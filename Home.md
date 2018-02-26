@@ -15,16 +15,54 @@ From the first tab it is possible to define the network and all the rules that w
 * Stimulation targets
 * Configuration
 
-At the bottom of the screen two consoles, a Javascript and a Python one, will let you interact programmatically with the environment. In particular through the Python console it is possible to interact interactively with the NetPyNE model. Any changes made through the Python console will reflect immediately to the UI and vice versa.
+At the bottom of the screen two consoles, a Javascript and a Python one, will let you interact programmatically with the environment. In particular through the Python console it is possible to interact programmatically with the NetPyNE model. Any changes made through the Python console will reflect immediately to the UI and vice versa.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/development/docs/NetPyNESync.gif)
 
+If you would like to import an example into the UI you can copy and paste the following lines into one cell of the Python console to load a network from a tutorial.
+
+```python
+from netpyne_ui.tests.tut3 import netParams, simConfig
+netpyne_geppetto.netParams=netParams
+netpyne_geppetto.simConfig=simConfig
+```
+
+To execute the cell just press `Shift + Enter`.
+
+Once you have defined your network you can click on the second tab at the top of the screen to explore its structural properties and visualise its morphology in 3D. This will result in NetPyNE instantiating the network and a confirmation dialog will prompt you to confirm. The larger the model the longer the instantiation will take.
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/exploreDialog.png)
+
+Once you confirm you the network will be loaded and you will be able to explore it.
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/explore.png)
+
+The icon on the top left corner will let you open a control panel to inspect in a tabular form all the populations and single cells that were created from your network definition. 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/controlPanel.png)
+
+For each cell or population you can (in order) show or hide the element, change its colour, assign a random one, or zoom.
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/plotMenu.png)
+
+From the plot menu (the bottom icon on the left column) you can choose among a range of available plots to inspect the structural properties of your network.
+ 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/plots.png)
+
+Clicking on the third tab at the top of your screen you can proceed with a simulation of the network.
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/simulateDialog.png)
+
+A confirmation dialog will once again prompt you to confirm presenting the option to run the simulation in parallel specifying the number of cores (this requires having MPI installed). Once you confirm you the network simulation will be loaded and you will be able to analyse it. The larger the model the longer the simulation will take.
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/simulatePlots.png)
+
+From the same plot menu (the bottom icon on the left column) you can now choose among a range of available plots to inspect the simulation results and analyse them.
+Moving back to the first tab you can change the definition of your network, from the definition tab you can jump to the third tab if you wish to move straight to simulating the network.
+
+The gear icon at the top right corner of the screen will let you import a model specifying its path
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/import.png)
+
+or export it to the folder as specified in the configuration section in the first tab (called simConfig in NetPyNE).
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/export.png)

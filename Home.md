@@ -16,6 +16,9 @@ From the first tab it is possible to define the network and all the rules that w
 * Configuration
 
 At the bottom of the screen two consoles, a Javascript and a Python one, will let you interact programmatically with the environment. In particular through the Python console it is possible to interact interactively with the NetPyNE model. Any changes made through the Python console will reflect immediately to the UI and vice versa.
+
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/NetPyNESync.gif)
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/exploreDialog.png)
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/explore.png)
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/controlPanel.png)

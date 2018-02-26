@@ -1,4 +1,4 @@
-Welcome to the NetPyNE-UI wiki!
+# Welcome to the NetPyNE-UI User Documentation!
 
 NetPyNE (www.netpyne.org) is a high-level Python interface to NEURON that facilitates the development, parallel simulation and analysis of biological neuronal networks.
 NetPyNE-UI is a simple user interface that can be used to control NetPyNE in a graphical environment.

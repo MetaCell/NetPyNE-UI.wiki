@@ -52,7 +52,7 @@ Clicking on the third tab at the top of your screen you can proceed with a simul
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/simulateDialog.png)
 
-A confirmation dialog will once again prompt you to confirm presenting the option to run the simulation in parallel specifying the number of cores (this requires having MPI installed). Once you confirm you the network simulation will be loaded and you will be able to analyse it. The larger the model the longer the simulation will take.
+A confirmation dialog will once again prompt you to confirm presenting the option to run the simulation in parallel specifying the number of cores (this requires having MPI installed). Once you confirm the network simulation will be loaded and you will be able to analyse it. The larger the model the longer the simulation will take.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/simulatePlots.png)
 

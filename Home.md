@@ -1,5 +1,5 @@
 Welcome to the NetPyNE-UI wiki!
-
+NetPyNE
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/mainConsole.png)
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/exploreDialog.png)
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/explore.png)

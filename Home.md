@@ -6,7 +6,7 @@ The UI splits the workflows in three tabs available at the top of the screen: ne
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/mainConsole.png)
 
-From the first tab it is possible to define the network and all the rules that will be used for its generation. Network definition comprises 6 different sections:
+From the first tab it is possible to define the network and all the rules that will be used for its generation. Network definition comprises 7 different sections:
 * Populations
 * Cell Rules
 * Synapses

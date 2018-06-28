@@ -1,3 +1,5 @@
+# Note: you need to have NEURON installed in your system before executing this steps.
+
 To install NetPyNE-UI through pip run from your terminal:
 
 ```

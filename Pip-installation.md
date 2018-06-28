@@ -17,3 +17,6 @@ NetPyNE-UI
 ```
 
 Any model you will export from NetPyNE-UI will end up in this folder. Similarly you will have to put in the workspace folder any model you would like to import into NetPyNE-UI.
+Running the `NetPyNE-UI` command will open your default browser at the URL `http://localhost:8888/geppetto` from where you will be able to use NetPyNE-UI. 
+
+Given NetPyNE-UI is still in development and this is just a preview alpha release you might encounter some problems, if that's the case please open an issue on this repo! 

@@ -1,9 +1,11 @@
 To install NetPyNE-UI through pip run from your terminal:
 
-`pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple netpyne_ui`
-`jupyter nbextension enable --py jupyter_geppetto`
-`jupyter serverextension enable --py jupyter_geppetto`
-`jupyter nbextension enable --py widgetsnbextension`
+```
+pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple netpyne_ui
+jupyter nbextension enable --py jupyter_geppetto
+jupyter serverextension enable --py jupyter_geppetto
+jupyter nbextension enable --py widgetsnbextension
+```
 
 Note that NetPyNE-UI is still under development and in alpha-release, the package is therefore only available from testpypi (hence the URL in the command above). While the first line installs locally NetPyNE-UI the next three lines will enable it. In the near future these additional three instructions will not be necessary. Once all the four instructions have executed without errors you can use NetPyNE-UI simply running `NetPyNE-UI` from your designated NetPyNE workspace folder.
 The workspace folder is any folder on your disk where you would like NetPyNE to create various files including the log and the python notebooks. 

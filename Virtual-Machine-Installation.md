@@ -4,7 +4,7 @@
 
 This installation method is currently supported on all the operating system supported by Virtual Box (Windows, MacOS X, Linux/Unix) and strongly recommended for Windows user that could have been experienced some issues with docker in the past.
 
-To start you will need to download and install [Virtual Box](https://www.virtualbox.org/wiki/Downloads) in your computer and download as well the [NetPyNE-UI image](https://drive.google.com/open?id=16xkRK1LiiO0X3UjuKytVENzwdZkjotcT).
+To start you will need to download and install [Virtual Box](https://www.virtualbox.org/wiki/Downloads) in your computer and download as well the VM image from here [NetPyNE-UI image](http://bit.ly/netpyneuivm) (pick the latest version).
 Once downloaded the image you can proceed to unzip this since we will need the file "netpyne.dvi" further in this procedure.
 
 ## Installation

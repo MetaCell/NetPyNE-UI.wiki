@@ -5,11 +5,11 @@
 This installation method is currently supported on all the operating system supported by Virtual Box (Windows, MacOS X, Linux/Unix) and strongly recommended for Windows user that could have been experienced some issues with docker in the past.
 
 To start you will need to download and install [Virtual Box](https://www.virtualbox.org/wiki/Downloads) in your computer and download as well the VM image from [NetPyNE-UI VM images](http://bit.ly/netpyneuivm) (pick the latest version).
-Once downloaded the image you can proceed to unzip this since we will need the file "netpyne.dvi" further in this procedure.
+Once downloaded the image you can proceed to unzip this since we will need the image file, e.g. "netpyne_ui_version_0_3.vdi", further down in this procedure.
 
 ## Installation
 
-Assuming the installation of Virtual Box has been completed, open Virtual Box and start creating a new image as per image below.
+Assuming the installation of Virtual Box has been completed, open Virtual Box and start creating a new image as per screenshot below.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/vm1.jpg)
 
@@ -21,7 +21,7 @@ Once the box "Create Virtual Machine" has been opened we can use the following p
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/vm2.png)
 
-In the next box we have to allocate the amount of memory we want to allocate exclusively for the virtual machine. During testing we did not experienced any issue with 1Gig of memory but if you are performing the installation on a recent and decent machine I would recommend to allocate at least 2Gig of memory for the virtual machine.
+In the next box we have to allocate the amount of memory we want to allocate exclusively for the virtual machine. During testing we did not experienced any issue with 1GB of memory but if you are performing the installation on a recent and decent machine I would recommend to allocate at least 2GB of memory for the virtual machine.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/vm3.png)
 

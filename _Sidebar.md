@@ -13,3 +13,7 @@
     * [Problem: This computer doesn't have VT-x/AMD-v enabled.](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-this-computer-doesnt-have-vt-xamd-v-enabled)
     * [Problem: Image operating system linux cannot be used on this platform](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-image-operating-system-linux-cannot-be-used-on-this-platform)
     * [Problem: Error response from daemon: Get https://registry-1.docker.io/v2/](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-error-response-from-daemon-get-httpsregistry-1dockeriov2)
+
+* [Pip Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation)
+
+* [Virtual Machine Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation)

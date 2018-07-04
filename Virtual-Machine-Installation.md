@@ -7,6 +7,21 @@ This installation method is currently supported on all the operating system supp
 To start you will need to download and install [Virtual Box](https://www.virtualbox.org/wiki/Downloads) in your computer and download as well the VM image from [NetPyNE-UI VM images](http://bit.ly/netpyneuivm) (pick the latest version).
 Once downloaded the image you can proceed to unzip this since we will need the image file, e.g. "netpyne_ui_version_0_3.vdi", further down in this procedure.
 
+**Please note the recommendation below:**
+Docker for Windows uses Microsoft Hyper-V for virtualization, and Hyper-V is not compatible with Oracle VirtualBox. Therefore, you cannot run the two solutions simultaneously.
+If you already tried to use Docker for windows and you are now ending up here after the docker installation you need to disable the Hyper-V to make VirtualBox works again.
+To do so you have to uncheck Hyper-V in
+```
+Control Panel -> Programs -> Programs and Features -> Turn Windows features on or off.
+```
+Images below.
+
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/controlpanel.jpg)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/program_features.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/hyper-v.png)
+
+**After a reboot, VirtualBox should be able to run again.**
+
 ## Installation
 
 Assuming the installation of Virtual Box has been completed, open Virtual Box and start creating a new image as per screenshot below.

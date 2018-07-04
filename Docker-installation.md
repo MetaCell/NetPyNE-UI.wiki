@@ -142,3 +142,9 @@ docker run --platform linux
 ```
 After you ran these commands you can try to start the NetPyNe-UI container again.
 If the tutorial is too long or even after following all the steps docker does not work you might want to switch to our Virtual Image solution using VirtualBox, refer to this [link](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation) for the installation.
+
+### Problem: Error response from daemon: Get https://registry-1.docker.io/v2/
+
+This problem is related to restictions on the network you are using or either by the usage of the Windows firewall.
+First disable your windows firewall, if that does not help talk with your network administrator.
+

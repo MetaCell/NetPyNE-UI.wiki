@@ -1,5 +1,10 @@
 # Index
 
+* [Pre-requisities](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#pre-requisities)
+  * [Prepare the virtual environment](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#prepare-the-virtual-environment)
+  * [Install Neuron in the virtual environment](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#install-neuron-in-the-virtual-environment)
+* [Install using Pip](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#install-using-pip)
+
 
 # Pre-requisities
 

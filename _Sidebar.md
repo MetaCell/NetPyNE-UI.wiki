@@ -15,6 +15,10 @@
     * [Problem: Error response from daemon: Get https://registry-1.docker.io/v2/](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-error-response-from-daemon-get-httpsregistry-1dockeriov2)
 
 * [Pip Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation)
+  * [Pre-requisities](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#pre-requisities)
+    * [Prepare the virtual environment](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#prepare-the-virtual-environment)
+    * [Install Neuron in the virtual environment](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#install-neuron-in-the-virtual-environment)
+  * [Install using Pip](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#install-using-pip)
 
 * [Virtual Machine Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation)
   * [NetPyNE-UI installation with Virtual Box](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#netpyne-ui-installation-with-virtual-box)

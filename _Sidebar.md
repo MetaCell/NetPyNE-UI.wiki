@@ -21,7 +21,6 @@
   * [Install using Pip](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#install-using-pip)
 
 * [Virtual Machine Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation)
-  * [NetPyNE-UI installation with Virtual Box](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#netpyne-ui-installation-with-virtual-box)
   * [Pre-requisites](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#pre-requisites)
   * [Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#installation)
   * [Use NetPyNE-UI](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#use-netpyne-ui)

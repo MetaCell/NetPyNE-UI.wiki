@@ -1,13 +1,10 @@
 # Index
 
-* [NetPyNE-UI installation with Virtual Box](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#netpyne-ui-installation-with-virtual-box)
-  * [Pre-requisites](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#pre-requisites)
-  * [Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#installation)
-  * [Use NetPyNE-UI](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#use-netpyne-ui)
+* [Pre-requisites](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#pre-requisites)
+* [Installation](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#installation)
+* [Use NetPyNE-UI](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation#use-netpyne-ui)
 
-# NetPyNE-UI installation with Virtual Box
-
-## Pre-requisites
+# Pre-requisites
 
 This installation method is currently supported on all the operating system supported by Virtual Box (Windows, MacOS X, Linux/Unix) and strongly recommended for Windows user that could have been experienced some issues with docker in the past.
 
@@ -29,7 +26,7 @@ Images below.
 
 **After a reboot, VirtualBox should be able to run again.**
 
-## Installation
+# Installation
 
 Assuming the installation of Virtual Box has been completed, open Virtual Box and start creating a new image as per screenshot below.
 
@@ -66,7 +63,7 @@ Quick tip, I would recommend to set the display with the resolution that better 
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/vm6.png)
 
-## Use NetPyNE-UI
+# Use NetPyNE-UI
 
 Good, if you arrived until this point we are now ready to use NetPyNE-UI.
 You can follow this procedure either using the terminal or the graphic interface, I will continue to use the UI in my case.

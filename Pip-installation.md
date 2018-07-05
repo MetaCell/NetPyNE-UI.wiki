@@ -1,3 +1,42 @@
+# Index
+
+
+# Pre-requisities
+
+## Prepare the virtual environment
+To make easier the installation you can use the python virtual environment to have a clean environment without issues related to different dependencies, etc.
+
+First of all we need to install the virtualenv, we assume you have python 2.7 and pip already installed, so in order to install virtual we need to run from the terminal:
+```
+pip install virtualenv
+```
+
+Once the virtualenv utility has been installed we can proceed to created our virtual environment:
+```
+cd ~
+mkdir netpyne-ui
+cd netpyne-ui
+virtualenv -p python2.7 ./
+source bin/activate
+```
+
+## Install Neuron in the virtual environment
+
+In the next step we will download and compile Neuron from the source and once done this will be added to the virtual environment.
+
+To download and compile Neuron we can follow the instructions for [MacOS](https://neuron.yale.edu/neuron/download/compilestd_osx) and [Linux](https://neuron.yale.edu/neuron/download/compile_linux).
+
+Once the sources have been compiled we can copy the folder **nrn**, created during the instructions linked, inside our bin folder in the virtual environment and then run the python installation.
+**Note, this procedure has to happen in the same terminal where you activated your virtual environment, to be sure you can run the command "which python" and check that the python interpreter is the one contained into your virtual environment**.
+
+```
+cp -R nrn ~/netpyne-ui/bin/
+cd ~/netpyne-ui/bin/nrn/src/nrnpython
+python setup.py install
+```
+Once the python installation will be completed you should have Neuron installed in your virtual environment, at this point you can continue with the pip installation of NetPyNe-UI with the steps below.
+
+# Install using Pip
 **Note: you need to have NEURON installed in your system before executing these steps.**
 
 To install NetPyNE-UI through pip run from your terminal:

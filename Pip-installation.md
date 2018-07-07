@@ -21,11 +21,11 @@ jupyter nbextension enable --py widgetsnbextension
 ```
 
 Note that NetPyNE-UI is still under development and in alpha-release, the package is therefore only available from testpypi (hence the URL in the command above). While the first line installs locally NetPyNE-UI the next three lines will enable it. In the near future these additional three instructions will not be necessary. Once all the four instructions have executed without errors you can use NetPyNE-UI simply running `NetPyNE-UI` from your designated NetPyNE workspace folder.
-The workspace folder is any folder on your disk where you would like NetPyNE to create various files including the log and the python notebooks. 
+The workspace folder is any folder on your disk where you would like NetPyNE to create various files including the log and the python notebooks. If you would like to use a default workspace with some ready to import models you can clone https://github.com/Neurosim-lab/netpyne_workspace.
 
 ```
-mkdir netpyne-workspace
-cd netpyne-workspace
+mkdir netpyne_workspace OR git clone https://github.com/Neurosim-lab/netpyne_workspace
+cd netpyne_workspace
 NetPyNE-UI
 ```
 

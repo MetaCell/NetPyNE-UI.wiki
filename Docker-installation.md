@@ -1,24 +1,59 @@
 # Index
 
-* [Install using Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-using-docker-self-contained-the-simplest).
-  * [Prerequisities](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#prerequisites)
-  * [For Windows Users](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#for-windows-users)
-  * [For Linux Users](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#for-linux-users)
-  * [For MacOs Users](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#for-macos-users)
-* [Docker is installed, what should I do now?](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#docker-is-installed-what-should-i-do-now)
-* [Install NEURON-UI using Docker graphical interface (Kitematic)](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-neuron-ui-using-docker-graphical-interface-kitematic)
-* [Install NEURON-UI using Docker graphical interface (Kitematic)](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-neuron-ui-using-docker-graphical-interface-kitematic-1)
-* [Install NEURON-UI using Docker from command line](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-neuron-ui-using-docker-from-command-line)
+* [Install NetPyNE-UI](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#docker-is-installed-what-should-i-do-now)
+* [Install Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-docker)
 * [Troubleshooting](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#troubleshooting)
-  * [Problem: port is already allocated](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-port-is-already-allocated)
-  * [Problem: This computer doesn't have VT-x/AMD-v enabled.](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-this-computer-doesnt-have-vt-xamd-v-enabled)
-  * [Problem: Image operating system linux cannot be used on this platform](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-image-operating-system-linux-cannot-be-used-on-this-platform)
-  * [Problem: Error response from daemon: Get https://registry-1.docker.io/v2/](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#problem-error-response-from-daemon-get-httpsregistry-1dockeriov2)
 
-# Install using Docker (self-contained, the simplest)
+# Install NetPyNE UI
+If you don't have docker installed see [Install Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-docker) first.
+To install locally the docker container of NetPyNE UI you can either use the [Kitematic GUI](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-netpyne-ui-using-kitematic) or work directly from the [console](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-netpyne-ui-using-docker-from-command-line).
 
-## Prerequisites
-In order to Install NetPyNE-UI with docker we need to install docker itself before you can proceed. If you have docker already installed in your system you can skip this sectio#
+## Install NetPyNE UI using Kitematic
+Install the right version of Kitematic for your OS from [here](https://github.com/docker/kitematic/releases).
+
+Open [Kitematic](https://kitematic.com/): search for netpyne-ui and create the container.
+
+![Image](https://github.com/metacell/netpyne-ui/raw/master/docs/kitematicImage.png)
+
+Start the container and click on Web preview to launch it. No need to ever use the command line, enjoy!
+
+![Kitematic](https://github.com/metacell/netpyne-ui/raw/master/docs/kitematicRun.png)
+
+### Install NetPyNE UI using Docker from command line
+
+To pull the docker container:
+
+```
+docker pull metacell/netpyne-ui
+```
+To run the docker container you have two options. Either
+
+```
+docker run -it -p 8888:8888 metacell/netpyne-ui
+```
+if you don't want to use a local folder for your NetPyNE workspace (you will only be able to access it SSHing into the docker container). Alternatively, if you want a local folder outside of the Docker container to host the NetPyNE-UI workspace (where you can import models from, export models to, inspect the log file you can run:
+
+```
+docker run -it -v ~/folder_in_your_computer:/home/jovyan/netpyne_workspace -p 8888:8888 metacell/netpyne-ui
+```
+
+This will mount your local folder `folder_in_your_computer` as a volume inside the container and will be used to host the NetPyNE-UI workspace. If you want you can get NetPyNE workspace with some examples available for you running the following 
+
+```
+git clone https://github.com/Neurosim-lab/netpyne_workspace
+```
+
+and pass that folder to the docker run script (`folder_in_your_computer` placeholder) above.
+
+Once you run your container you can open your browser and connect to http://localhost:8888/geppetto.
+
+One note for Windows users - once the docker image has been pulled and the NetPyNE-UI container created, you can reach your instance of NetPyNE-UI by default at the address 192#
+
+![windows_docker2](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/development/docs/docker_windows2.png)
+
+# Install Docker
+
+In order to Install NetPyNE-UI with docker we need to install docker itself before you can proceed. If you have docker already installed in your system you can skip this section.
 Below you can find the link with the procedure to follow depending on the OS you are using. If you have a local virtual machine [this link](https://docs.docker.com/machine/get-#
 
 ### For Windows users
@@ -46,48 +81,10 @@ Once the command has been executed you need to open a new terminal or login in y
 To install docker on Mac OS follow the link below with the instructions.
 [MacOS](https://docs.docker.com/docker-for-mac/install/)
 
-## Docker is installed, what should I do now?
-Once you completed the docker installation you have 2 ways to proceed further.
-You can use the kitematic GUI and do everything from a nice interface, however if you are fine working with the console you can skip the kitematic section and jump directly to #
 
-## Install NEURON-UI using Docker graphical interface (Kitematic)
-Retrieve the right version of Kitematic for your OS from [here](https://github.com/docker/kitematic/releases).
+# Troubleshooting
 
-## Install NEURON-UI using Docker graphical interface (Kitematic)
-Retrieve the right version of Kitematic for your OS from [here](https://github.com/docker/kitematic/releases).
-
-Open [Kitematic](https://kitematic.com/): search for netpyne-ui and create the container.
-
-![Image](https://github.com/metacell/netpyne-ui/raw/master/docs/kitematicImage.png)
-
-Start the container and click on Web preview to launch it. No need to ever use the command line, enjoy!
-
-![Kitematic](https://github.com/metacell/netpyne-ui/raw/master/docs/kitematicRun.png)
-
-### Install NEURON-UI using Docker from command line•
-To pull the docker container:
-```
-docker pull metacell/netpyne-ui
-```
-To run the docker container:
-```
-docker run -it -p 8888:8888 metacell/netpyne-ui
-```
-Or alternatively, if you want a local folder outside of the Docker container to host the NetPyNE-UI workspace (where you can import models from, export models to, inspect the l#
-```
-docker run -it -v ~/folder_in_your_computer:/home/jovyan/netpyne_workspace -p 8888:8888 metacell/netpyne-ui
-```
-This will mount your local folder `folder_in_your_computer` as a volume inside the container and will be used to host the NetPyNE-UI workspace (`/home/jovyan/netpyne_workspace`#
-
-Once you run your container you can open your browser and connect to http://localhost:8888/geppetto.
-
-One note for Windows users - once the docker image has been pulled and the NetPyNE-UI container created, you can reach your instance of NetPyNE-UI by default at the address 192#
-
-![windows_docker2](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/development/docs/docker_windows2.png)
-
-## Troubleshooting
-
-### Problem: port is already allocated
+## Problem: port is already allocated
 
 This problem happens when a instance of docker is already running and allocated already that port (e.g. 8888).
 
@@ -141,7 +138,7 @@ If the previous 2 solutions did not work you can run the command below, that wil
 docker run -it -p 8888:8889 metacell/netpyne-ui
 ```
 
-### Problem: This computer doesn't have VT-x/AMD-v enabled.
+## Problem: This computer doesn't have VT-x/AMD-v enabled.
 
 This problem happens exclusively on windows and it is related to the Hyper-V feature not enabled in the BIOS machine and probably as well on windows itself.
 An exhaustive explanation of how to fix the problem is reported by Microsoft at this [link](https://blogs.technet.microsoft.com/canitpro/2015/09/08/step-by-step-enabling-hyper-v-for-use-on-windows-10/).
@@ -160,7 +157,7 @@ docker run --platform linux
 After you ran these commands you can try to start the NetPyNe-UI container again.
 If the tutorial is too long or even after following all the steps docker does not work you might want to switch to our Virtual Image solution using VirtualBox, refer to this [link](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation) for the installation.
 
-### Problem: Error response from daemon: Get https://registry-1.docker.io/v2/
+## Problem: Error response from daemon: Get https://registry-1.docker.io/v2/
 
 This problem is related to restictions on the network you are using or either by the usage of the Windows firewall.
 First disable your windows firewall, if that does not help talk with your network administrator.

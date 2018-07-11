@@ -31,7 +31,7 @@ To run the docker container you have two options. Either
 ```
 docker run -it -p 8888:8888 metacell/netpyne-ui
 ```
-if you don't want to use a local folder for your NetPyNE workspace (you will only be able to access it SSHing into the docker container). Alternatively, if you want a local folder outside of the Docker container to host the NetPyNE-UI workspace (where you can import models from, export models to, inspect the log file you can run:
+if you don't want to use a local folder for your NetPyNE workspace (you will only be able to access it SSHing into the docker container). Alternatively, if you want a local folder outside of the Docker container to host the NetPyNE-UI workspace (where you can import models from, export models to, inspect the log file) you can run:
 
 ```
 docker run -it -v ~/folder_in_your_computer:/home/jovyan/netpyne_workspace -p 8888:8888 metacell/netpyne-ui

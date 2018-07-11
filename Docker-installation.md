@@ -6,7 +6,7 @@
 
 # Install NetPyNE UI
 If you don't have docker installed see [Install Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-docker) first.
-To install locally the docker container of NetPyNE UI you can either use the [Kitematic GUI](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-netpyne-ui-using-kitematic) or work directly from the [console](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-netpyne-ui-using-docker-from-command-line).
+To install locally the docker container of NetPyNE UI you can either use the [Kitematic GUI](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-netpyne-ui-using-kitematic) or work directly from the [command line](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation#install-netpyne-ui-using-docker-from-command-line).
 
 ## Install NetPyNE UI using Kitematic
 Install the right version of Kitematic for your OS from [here](https://github.com/docker/kitematic/releases).

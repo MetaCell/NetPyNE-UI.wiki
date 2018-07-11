@@ -7,7 +7,7 @@
 
 
 # Install using Pip
-**Note: you need to have NEURON installed in your system before executing these steps.** 
+**Note: you need to have NEURON installed in your system before executing these steps. See [instructions](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-crxd-Version).** 
 
 **If you would like to setup a Python virtual environment (useful if you already have a different version of some of the libraries installed in your system and you want to avoid conflicts) jump [here](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#setting-up-a-python-virtual-environment) before installing NetPyNE UI.**
 
@@ -58,7 +58,7 @@ source bin/activate
 
 In the next step we will download and compile NEURON from the source and once done this will be added to the virtual environment.
 
-To download and compile NEURON we can follow the instructions for [MacOS](https://neuron.yale.edu/neuron/download/compilestd_osx) and [Linux](https://neuron.yale.edu/neuron/download/compile_linux).
+To download and compile NEURON we can follow these [instructions](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-crxd-Version).
 
 Once the sources have been compiled we can copy the folder **nrn**, created during the instructions linked, inside our bin folder in the virtual environment and then run the python installation.
 **Note, this procedure has to happen in the same terminal where you activated your virtual environment, to be sure you can run the command "which python" and check that the python interpreter is the one contained into your virtual environment**.

@@ -14,7 +14,7 @@
 To install NetPyNE-UI through pip run from your terminal:
 
 ```
-pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple netpyne_ui
+pip install netpyne_ui
 jupyter nbextension enable --py jupyter_geppetto
 jupyter serverextension enable --py jupyter_geppetto
 jupyter nbextension enable --py widgetsnbextension

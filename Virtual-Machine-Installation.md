@@ -40,9 +40,9 @@ Once the box "Create Virtual Machine" has been opened we can use the following p
 
 ![](https://image.ibb.co/gpFy6o/vm_new1.png)
 
-In the next box we have to allocate the amount of memory we want to allocate exclusively for the virtual machine. During testing we did not experienced any issue with 1GB of memory but if you are performing the installation on a recent and decent machine I would recommend to allocate at least 2GB of memory for the virtual machine.
+In the next box we have to allocate the amount of memory we want to allocate exclusively for the virtual machine. We strongly recommend to allocate at least 2GB of memory for the virtual machine.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/vm3.png)
+![](https://image.ibb.co/nzKKU8/vm4_new.png)
 
 The Next box will let us decide whether we want to create a brand new image or use an image already created.
 At this point you can pick the file netpyne.vdi from the zip archive downloaded and extracted previously.

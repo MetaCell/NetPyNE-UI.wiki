@@ -36,9 +36,9 @@ Once the box "Create Virtual Machine" has been opened we can use the following p
 
 * Name: netpyne-ui (this is arbitrary and you can choose the name you prefer).
 * Type: Linux
-* Version: Ubuntu  (32-bit).
+* Version: Ubuntu  (64-bit).
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/vm2.png)
+![](https://image.ibb.co/gpFy6o/vm_new1.png)
 
 In the next box we have to allocate the amount of memory we want to allocate exclusively for the virtual machine. During testing we did not experienced any issue with 1GB of memory but if you are performing the installation on a recent and decent machine I would recommend to allocate at least 2GB of memory for the virtual machine.
 
@@ -71,7 +71,7 @@ First of all open the folder on the desktop called "testuser's Home".
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/ddelpiano-patch-1/docs/vm7.jpg)
 
-Now click on the bash script called "start_netpyne_ui.sh" and then click on "Run in Terminal".
+Now click on the bash script called "start_netpyne-ui.sh" and then click on "Run in Terminal".
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/vm8.jpg)
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/vm9.jpg)
@@ -79,5 +79,10 @@ Now click on the bash script called "start_netpyne_ui.sh" and then click on "Run
 Great, now you should see the browser firefox opening with the NetPyNE-UI ready to be used.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/vm10.png)
+
+In order to stop NetPyNE-UI use the other script called "stop_netpyne-ui.sh" and then click on "Run in Terminal".
+
+![](https://preview.ibb.co/hGoDp8/vm2_new.png)
+![](https://preview.ibb.co/eMoDp8/vm3_new.png)
 
 Thanks!

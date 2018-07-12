@@ -40,7 +40,7 @@ Once the box "Create Virtual Machine" has been opened we can use the following p
 
 ![](https://image.ibb.co/gpFy6o/vm_new1.png)
 
-In the next box we have to allocate the amount of memory we want to allocate exclusively for the virtual machine. We strongly recommend to allocate at least 2GB of memory for the virtual machine.
+In the next box we have to allocate the amount of memory we want to allocate exclusively for the virtual machine. We strongly recommend to allocate at least 3GB of memory for the virtual machine, if possible 4GB would it be far better since some simulation like [gui_tut2.py](https://github.com/Neurosim-lab/netpyne_workspace/blob/CNS18/gui_tut2.py) will definitely need more memory to be imported and executed.
 
 ![](https://image.ibb.co/nzKKU8/vm4_new.png)
 

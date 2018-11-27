@@ -1,4 +1,10 @@
-# Welcome to the NetPyNE-UI Documentation!
+# Installing NetPyNE-UI
+
+There are 3 ways to install NetPyNE-UI:
+
+1) ![Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation) - 
+
+# NetPyNE-UI Documentation
 
 NetPyNE (www.netpyne.org) is a high-level Python interface to NEURON that facilitates the development, parallel simulation and analysis of biological neuronal networks.
 NetPyNE-UI is a simple user interface that can be used to control NetPyNE in a graphical environment.

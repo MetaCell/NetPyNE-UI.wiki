@@ -2,7 +2,7 @@
 
 NetPyNE (www.netpyne.org) is a high-level Python interface to NEURON that facilitates the development, parallel simulation and analysis of biological neuronal networks.
 NetPyNE-UI is a simple user interface that can be used to control NetPyNE in a graphical environment.
-The UI splits the workflows in three tabs available at the top of the screen: network definition, network exploration and network simulation and analysis.
+The UI splits the workflows in two tabs available at the top of the screen: define your network and create network.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki1.png)
 
@@ -48,7 +48,7 @@ From the plot menu (the bottom icon on the left column) you can choose among a r
  
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki6.png)
 
-Clicking on the third tab at the top of your screen you can proceed with a simulation of the network.
+Once in the second tab, clicking on the rocket icon on the top right corner of the ui you can proceed with a simulation of the network.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki7.png)
 
@@ -57,9 +57,9 @@ A confirmation dialog will once again prompt you to confirm presenting the optio
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki8.png)
 
 From the same plot menu (the bottom icon on the left column) you can now choose among a range of available plots to inspect the simulation results and analyse them.
-Moving back to the first tab you can change the definition of your network, from the definition tab you can jump to the third tab if you wish to move straight to simulating the network.
+Moving back to the first tab you can change the definition of your network, from the definition tab you can jump to back to the second tab where you can re-sync the new network defined with the one instantiated clicking on the sync icon on the top right corner of the UI, above the rocket icon.
 
-The gear icon at the top right corner of the screen will let you import a model specifying its path
+If you need to import your model you can use the new AppBar with the hamburger icon on the top left of the UI
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki9.png)
 

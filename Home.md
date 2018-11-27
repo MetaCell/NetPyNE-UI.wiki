@@ -6,7 +6,7 @@ There are 3 ways to install NetPyNE-UI:
 
 [2) Install using pip](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation) - Installs NetPyNE and NetPyNE-UI on your system via a simple pip command, but requires having [NEURON already installed](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-crxd-Version).
 
-[3) Virtual machine](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation) - Download a virtual machine image with everything pre-installed. Requires Virtual box.  
+[3) Virtual machine](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation) - Download a virtual machine image with everything pre-installed. Requires the Virtual Box software.  
 
 # NetPyNE-UI Documentation
 

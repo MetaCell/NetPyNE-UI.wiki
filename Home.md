@@ -59,9 +59,22 @@ A confirmation dialog will once again prompt you to confirm presenting the optio
 From the same plot menu (the bottom icon on the left column) you can now choose among a range of available plots to inspect the simulation results and analyse them.
 Moving back to the first tab you can change the definition of your network, from the definition tab you can jump to back to the second tab where you can re-sync the new network defined with the one instantiated clicking on the sync icon on the top right corner of the UI, above the rocket icon.
 
-If you need to import your model you can use the new AppBar with the hamburger icon on the top left of the UI
+Finally below a description of all the options available with our new AppBar, available with the hamburger icon on the top left corner.
+Once clicked on the icon these are the options available:
+- **New** : Clean the current model and let the user define or load a new one.
+- **Open** : Loads a JSON that might contain any of the following:
+  - HLS (high level specification  “what would populate the *define* tab”).
+  - Instantiated network (the parameters that are use in the second tab to visualise the network).
+  - Simulation results (the plots).
+  - Simulation configuration (the simConfig card in *define network*).
+- **Save** : Allows the user to save an HLS/Instantiated network/simulation results/simulation configuration in a JSON file.
+- **Import** : It allows the user to import the netParams and/or simConfig stored in a python file.
+- **Export** : It allows the user to export the netParams and/or simConfig storing them in a python file.
+- **Import Template** : This option takes a single cell created through Neuron (.hoc or .py), convert and place it into the NetPyNE model. Once this has been done it's possible to check and visualise what has been imported going to the CellRule section to see the template imported and translated into netpyne (sections, mechanism, diam, conductivity, etc).
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki11.png)
+
+Below an example with the user trying to import netParams and simConfig through a python script,
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki9.png)
 

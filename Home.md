@@ -61,6 +61,8 @@ Moving back to the first tab you can change the definition of your network, from
 
 If you need to import your model you can use the new AppBar with the hamburger icon on the top left of the UI
 
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki11.png)
+
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki9.png)
 
 or export it to the folder as specified in the configuration section in the first tab (called simConfig in NetPyNE).

@@ -13,7 +13,7 @@ From the first tab it is possible to define the network and all the rules that w
 * Connectivity Rules
 * Stimulation sources
 * Stimulation targets
-* Configuration
+* Configuration configuration
 
 At the bottom of the screen two consoles, a Javascript and a Python one, will let you interact programmatically with the environment. In particular through the Python console it is possible to interact programmatically with the NetPyNE model. Any changes made through the Python console will reflect immediately to the UI and vice versa.
 
@@ -63,21 +63,21 @@ Finally below a description of all the options available with our new AppBar, av
 Once clicked on the icon these are the options available:
 - **New** : Clean the current model and let the user define or load a new one.
 - **Open** : Loads a JSON that might contain any of the following:
-  - HLS (high level specification  “what would populate the *define* tab”).
-  - Instantiated network (the parameters that are use in the second tab to visualise the network).
-  - Simulation results (the plots).
-  - Simulation configuration (the simConfig card in *define network*).
-- **Save** : Allows the user to save an HLS/Instantiated network/simulation results/simulation configuration in a JSON file.
-- **Import** : It allows the user to import the netParams and/or simConfig stored in a python file.
-- **Export** : It allows the user to export the netParams and/or simConfig storing them in a python file.
-- **Import Template** : This option takes a single cell created through Neuron (.hoc or .py), convert and place it into the NetPyNE model. Once this has been done it's possible to check and visualise what has been imported going to the CellRule section to see the template imported and translated into netpyne (sections, mechanism, diam, conductivity, etc).
+  - High-level network parameters (netParams)  -- populates most of the *Define network* tab.
+  - Simulation configuration (simConfig) -- populates the 2 bottom configuration cards in the *Define network* tab.
+  - Instantiated network (sim.net) -- parameters of all the cells and connections used to visualise and simulate the network in the *Create and simualate* tab.
+  - Simulation results (sim.simData) -- simulation outputs required for the analysis plots.
+
+- **Save** : Save the network parameters (netParams), simulation configuaration (simConfig), instantiated network and/or simulation results to a JSON file.
+- **Import** : Import the netParams and/or simConfig from a Python script.
+- **Export** : Export the netParams and/or simConfig to a Python script.
+- **Import Template** : Extracts the parameters from a NEURON .hoc or .py cell template and creates a cell rule (netParams.cellParams) in NetPyNE, so the cell can be used in the network model. To check and visualise how the cell template was imported (sections, mechanisms, etc) go to the "Cell rules" section.
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki11.png)
 
-Below an example with the user trying to import netParams and simConfig through a python script,
+Below is an example where the user imports netParams and simConfig from a Python script:
 
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki9.png)
 
-or export it to the folder as specified in the configuration section in the first tab (called simConfig in NetPyNE).
-
+Here, the user exports netParams and simConfig to a Python script:
 ![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/updated_documentation/docs/wiki10.png)

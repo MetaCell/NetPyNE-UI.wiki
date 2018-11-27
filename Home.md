@@ -2,7 +2,11 @@
 
 There are 3 ways to install NetPyNE-UI:
 
-1) [Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation) - 
+[1) Install using Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation) - Pre-packaged installation that includes everything you need in a Docker container: NEURON, NetPyNE and NetPyNE-UI. 
+
+[2) Install using pip](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation) - Installs NetPyNE and NetPyNE-UI on your system via a simple pip command, but requires having [NEURON already installed](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-crxd-Version).
+
+[3) Virtual machine](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation) - Download a virtual machine image with everything pre-installed. Requires Virtual box.  
 
 # NetPyNE-UI Documentation
 

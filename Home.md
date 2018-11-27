@@ -2,7 +2,7 @@
 
 There are 3 ways to install NetPyNE-UI:
 
-1) ![Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation) - 
+1) [Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation) - 
 
 # NetPyNE-UI Documentation
 

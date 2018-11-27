@@ -13,7 +13,7 @@ From the first tab it is possible to define the network and all the rules that w
 * Connectivity Rules
 * Stimulation sources
 * Stimulation targets
-* Configuration configuration
+* Simulation configuration
 
 At the bottom of the screen two consoles, a Javascript and a Python one, will let you interact programmatically with the environment. In particular through the Python console it is possible to interact programmatically with the NetPyNE model. Any changes made through the Python console will reflect immediately to the UI and vice versa.
 

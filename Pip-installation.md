@@ -7,7 +7,9 @@
 
 
 # Install using Pip
-**Note: you need to have NEURON installed in your system before executing these steps. See [instructions](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-crxd-Version).** 
+
+**Important: You need to have Python 3 and NEURON installed in your system before executing these steps.
+To install Python go to the [official Python web](www.python.org>) or the [Anaconda Distribution web](www.anaconda.com/distribution/). To install NEURON see [instructions](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-(version-7.6.2-with-crxd)).** 
 
 **If you would like to setup a Python virtual environment (useful if you already have a different version of some of the libraries installed in your system and you want to avoid conflicts) jump [here](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#setting-up-a-python-virtual-environment) before installing NetPyNE UI.**
 
@@ -21,10 +23,10 @@ jupyter nbextension enable --py widgetsnbextension
 ```
 
 The first line will download and install NetPyNE-UI while the next three lines will enable it. In the near future these additional three instructions will not be necessary. Once all the four instructions have executed without errors you can use NetPyNE-UI simply running `NetPyNE-UI` from your designated NetPyNE workspace folder.
-The workspace folder is any folder on your disk where you would like NetPyNE to create various files including the log and the python notebooks. If you would like to use a default workspace with some ready to import models you can clone https://github.com/Neurosim-lab/netpyne_workspace.
+The workspace folder is any folder on your disk where you would like NetPyNE to create various files including the log and the python notebooks. If you would like to use a default workspace with some ready to import models you can clone https://github.com/MetaCell/netpyne_workspace.
 
 ```
-mkdir netpyne_workspace OR git clone https://github.com/Neurosim-lab/netpyne_workspace
+mkdir netpyne_workspace OR git clone https://github.com/MetaCell/netpyne_workspace
 cd netpyne_workspace
 NetPyNE-UI
 ```
@@ -58,7 +60,7 @@ source bin/activate
 
 In the next step we will download and compile NEURON from the source and once done this will be added to the virtual environment.
 
-To download and compile NEURON we can follow these [instructions](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-crxd-Version).
+To download and compile NEURON we can follow these [instructions](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-(version-7.6.2-with-crxd)).
 
 Once the sources have been compiled we can copy the folder **nrn**, created during the instructions linked, inside our bin folder in the virtual environment and then run the python installation.
 **Note, this procedure has to happen in the same terminal where you activated your virtual environment, to be sure you can run the command "which python" and check that the python interpreter is the one contained into your virtual environment**.

@@ -8,6 +8,8 @@ There are 3 ways to install NetPyNE-UI:
 
 [3) Virtual machine](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation) - Download a virtual machine image with everything pre-installed. Requires the Virtual Box software.  
 
+Alternatively, you can use the online version of the NetPyNE GUI: http://netpyne.org/gui. Note that this has a limited number of simultaneous users, so if it is busy please try again at a later time.   
+
 # NetPyNE-UI Documentation
 
 NetPyNE (www.netpyne.org) is a high-level Python interface to NEURON that facilitates the development, parallel simulation and analysis of biological neuronal networks.

@@ -11,3 +11,5 @@
 - Detailed-cell network video tutorial (coming soon)
 
 - Multiscale (with RxD and LFP) 3-layer network video tutorial (coming soon)
+
+Note: The [NetPyNE UI CNS'18 Tutorial slides](bit.ly/netpyne-ui-tut) also include step-by-step instructions for the above 3 tutorials, although they are based on the previous GUI version (v0.4).

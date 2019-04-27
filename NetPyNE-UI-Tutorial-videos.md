@@ -6,8 +6,8 @@
 
 4) Follow the step-by-step instructions in these 3 videos:
 
-- Simple-cell network video tutorial
+- Simple-cell network video tutorial: https://youtu.be/TKvJNHOL1oY 
 
-- Detailed-cell network video tutorial
+- Detailed-cell network video tutorial (coming soon)
 
-- Multiscale (with RxD and LFP) 3-layer network video tutorial
+- Multiscale (with RxD and LFP) 3-layer network video tutorial (coming soon)

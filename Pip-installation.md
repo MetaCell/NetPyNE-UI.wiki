@@ -11,7 +11,7 @@
 **Important: You need to have Python 3 and NEURON installed in your system before executing these steps.
 To install Python go to the [official Python web](www.python.org>) or the [Anaconda Distribution web](www.anaconda.com/distribution/). To install NEURON see [instructions](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-(version-7.6.2-with-crxd)).** 
 
-**If you would like to setup a Python virtual environment (useful if you already have a different version of some of the libraries installed in your system and you want to avoid conflicts) jump [here](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#setting-up-a-python-virtual-environment) before installing NetPyNE UI.**
+**We strongly recommend installing a Python virtual environment (useful if you already have a different version of some of the libraries installed in your system and you want to avoid conflicts or modifying your pre-existing Jupyter installation). To create a Python virtual environment jump [here](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation#setting-up-a-python-virtual-environment) before installing NetPyNE UI.**
 
 To install NetPyNE-UI through pip run from your terminal:
 

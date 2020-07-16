@@ -1,16 +1,8 @@
-# Installing NetPyNE-UI
+# NetPyNE-UI
 
-There are 3 ways to install NetPyNE-UI:
+You can use the online version of the NetPyNE GUI at **[http://netpyne.org/gui](http://netpyne.org/gui)**. Note that this has a limited number of simultaneous users, so if it is busy please try again at a later time.   
 
-[1) Install using pip](https://github.com/MetaCell/NetPyNE-UI/wiki/Pip-installation) - Installs NetPyNE and NetPyNE-UI on your system via a simple pip command, but requires having [NEURON already installed](https://github.com/MetaCell/NetPyNE-UI/wiki/Installing-NEURON-(version-7.6.2-with-crxd)).
-
-[2) Install using Docker](https://github.com/MetaCell/NetPyNE-UI/wiki/Docker-installation) - Pre-packaged installation that includes everything you need in a Docker container: NEURON, NetPyNE and NetPyNE-UI. 
-
-[3) Virtual machine](https://github.com/MetaCell/NetPyNE-UI/wiki/Virtual-Machine-Installation) - Download a virtual machine image with everything pre-installed. Requires the Virtual Box software.  
-
-Alternatively, you can use the online version of the NetPyNE GUI: http://netpyne.org/gui. Note that this has a limited number of simultaneous users, so if it is busy please try again at a later time.   
-
-# NetPyNE-UI Documentation
+# Documentation
 
 NetPyNE (www.netpyne.org) is a high-level Python interface to NEURON that facilitates the development, parallel simulation and analysis of biological neuronal networks.
 NetPyNE-UI is a simple user interface that can be used to control NetPyNE in a graphical environment.

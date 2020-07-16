@@ -34,7 +34,7 @@ At the bottom of the screen two consoles, a Javascript and a Python one, will le
 If you would like to import an example into the UI you can copy and paste the following lines into one cell of the Python console to load a network from a tutorial.
 
 ```python
-from netpyne_ui.tests.tut3 import netParams, simConfig
+from netpyne_ui.examples.tut3 import netParams, simConfig
 netpyne_geppetto.netParams=netParams
 netpyne_geppetto.simConfig=simConfig
 ```

@@ -118,11 +118,9 @@ Once clicked on the icon these are the options available:
 - **Tutorials** : Some tutorials pre-loaded to play with.
 - **Help** : Some useful links to documentation.
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki11.png)
-
 Below is an example where the user imports netParams and simConfig from a Python script:
 
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki9.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/documentation/docs/wiki17.png)
 
 Here, the user exports netParams and simConfig to a Python script:
-![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/master/docs/wiki10.png)
+![](https://raw.githubusercontent.com/MetaCell/NetPyNE-UI/documentation/docs/wiki11.png)
